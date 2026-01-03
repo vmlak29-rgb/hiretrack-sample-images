@@ -1,0 +1,53 @@
+{
+  "intents": [
+    {
+      "intent": "apply",
+      "description": "User wants to know how to apply for a job",
+      "examples": [
+        "How to apply?",
+        "How do I apply for a job?",
+        "Application process",
+        "How can I apply for driver job?",
+        "Apply for conductor job",
+        "Steps to apply"
+      ],
+      "response": "You can apply by selecting a job role (Driver, Conductor, or Mechanic) and uploading the required documents."
+    },
+    {
+      "intent": "documents",
+      "description": "User asks about required documents",
+      "examples": [
+        "What documents are required?",
+        "Documents needed",
+        "Required documents for driver",
+        "What certificates are needed?",
+        "Document list"
+      ],
+      "response": "Driver: Driving License and Aadhaar. Conductor: Education Certificate and Aadhaar. Mechanic: ITI Certificate and Aadhaar."
+    },
+    {
+      "intent": "status",
+      "description": "User asks about application status",
+      "examples": [
+        "What is application status?",
+        "Status meaning",
+        "What does pending mean?",
+        "My application status",
+        "Approved or rejected meaning"
+      ],
+      "response": "Pending means under review. Approved means selected. Rejected means not eligible."
+    },
+    {
+      "intent": "contact",
+      "description": "User wants support or contact details",
+      "examples": [
+        "How to contact support?",
+        "Contact details",
+        "Help desk",
+        "Customer support",
+        "Support number or email"
+      ],
+      "response": "You can contact support at support@hiretrack.com."
+    }
+  ]
+}
